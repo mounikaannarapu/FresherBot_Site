@@ -1,0 +1,2 @@
+This update introduces a dark/light theme toggle to the React application using Tailwind CSS and React state management. The theme preference is persisted in localStorage to maintain consistency across user sessions. Tailwind is configured with class-based dark mode support, and the toggle is integrated into the Navbar. All major components and pages have been updated to respond to theme changes, ensuring a smooth and consistent visual experience across the entire site.
+
